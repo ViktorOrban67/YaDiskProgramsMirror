@@ -1,0 +1,140 @@
+{
+  "yandex_token": "Ваш_токен",
+  "github_token": "",
+  "disk_folder": "app:/",
+  "apps": [
+    {
+      "repo": "throneproj/Throne",
+      "folder": "Throne",
+      "assets": [
+        { "regex": "windows-universal-installer.*\\.exe$",   "target_name": "throne-win-setup.exe" },
+        { "regex": "macos-arm64.*\\.zip$",  "target_name": "throne-mac-M.zip" },
+        { "regex": "amd64\\.deb$",       "target_name": "throne-debian.deb" },
+        { "regex": "amd64\\.rpm$",      "target_name": "throne-fedora.rpm" }
+      ]
+    },
+    {
+      "repo": "Flowseal/tg-ws-proxy",
+      "folder": "TG WS Proxy",
+      "assets": [
+        { "regex": "^TgWsProxy_windows\\.exe$",   "target_name": "tg-ws-proxy-win.exe" },
+        { "regex": "universal*\\.dmg$",  "target_name": "tg-ws-proxy-mac.dmg" },
+        { "regex": "amd64\\.deb$",       "target_name": "tg-ws-proxy-debian.deb" },
+        { "regex": "amd64\\.rpm$",      "target_name": "tg-ws-proxy-fedora.rpm" }
+      ]
+    },
+    {
+      "repo": "2dust/v2rayn",
+      "folder": "v2rayN",
+      "assets": [
+        { "regex": "^v2rayN-windows-64\\.zip$",   "target_name": "v2rayN-win.zip" },
+        { "regex": "arm64*\\.dmg$",  "target_name": "v2rayN-mac-M.dmg" },
+        { "regex": "64\\.deb$",       "target_name": "v2rayN-debian.deb" },
+        { "regex": "64\\.rpm$",      "target_name": "v2rayN-fedora.rpm" }
+      ]
+    },
+    {
+      "repo": "KometTeam/Komet",
+      "folder": "Komet",
+      "prerelease": true,
+      "assets": [
+        { "regex": "oneme-universal.*\\.apk$",   "target_name": "komet-android.apk" },
+        { "regex": "macos.*\\.zip$",  "target_name": "komet-mac.zip" },
+        { "regex": "windows-x64\\.zip$",       "target_name": "komet-win.zip" },
+        { "regex": "linux-x64.tar\\.gz$",      "target_name": "komet-linux.tar.gz" }
+      ]
+    },
+    {
+      "fdroid": "net.typeblog.shelter",
+      "folder": "Shelter",
+      "target_name": "Shelter.apk"
+    },
+    {
+      "mozilla_android": "arm64-v8a",
+      "folder": "Firefox",
+      "target_name": "firefox-android.apk"
+    },
+    { "mozilla_desktop": "win64", "lang": "ru", "folder": "Firefox", "target_name": "firefox-windows-x64-setup.exe" },
+    { "mozilla_desktop": "mac", "lang": "ru", "folder": "Firefox", "target_name": "firefox-macos.dmg" },
+    { "mozilla_desktop": "linux64", "lang": "ru", "folder": "Firefox", "target_name": "firefox-linux-x64.tar.xz" },
+    { "apt": "firefox", "folder": "Firefox", "target_name": "firefox-debian.deb" },
+    { "rpm": "firefox", "folder": "Firefox", "target_name": "firefox-fedora.rpm" },
+    { "pacman": "firefox", "folder": "Firefox", "target_name": "firefox-arch.pkg.tar.zst" },
+    {
+      "repo": "deltachat/deltachat-desktop",
+      "folder": "DeltaChat",
+      "assets": [
+        { "regex": "Setup.x64.*\\.exe$",   "target_name": "DeltaChat-win.exe" },
+        { "regex": "universal.*\\.dmg$",  "target_name": "DeltaChat-mac.dmg" },
+        { "regex": "x86_64\\.AppImage$",       "target_name": "DeltaChat-linux.AppImage" },
+        { "regex": "x86_64\\.rpm$",      "target_name": "DeltaChat-fedora.rpm" },
+        { "regex": "amd64\\.deb$",      "target_name": "DeltaChat-debian.deb" }
+      ]
+    },
+    {
+      "repo": "2dust/v2rayng",
+      "folder": "v2rayNG",
+      "assets": [
+        { "regex": "universal.*\\.apk$", "target_name": "v2rayNG.apk" }
+      ]
+    }, 
+    {
+      "repo": "ProtonVPN/android-app",
+      "folder": "ProtonVPN",
+      "assets": [
+        { "regex": "fdroid.*\\.apk$", "target_name": "ProtonVPN.apk" }
+      ]
+    }, 
+    {
+      "repo": "flowseal/zapret-discord-youtube",
+      "folder": "Zapret",
+      "assets": [
+        { "regex": ".*\\.zip$", "target_name": "Flowseal-win.zip" }
+      ]
+    }, 
+    {
+      "repo": "bol-van/zapret",
+      "folder": "Zapret",
+      "assets": [
+        { "regex": "^zapret-v[0-9.]+\\.tar\\.gz$", "target_name": "bol-van-linux.tar.gz" }
+      ]
+    }, 
+    {
+      "repo": "Happ-proxy/happ-android",
+      "folder": "Happ",
+      "assets": [
+        { "regex": "Happ.*\\.apk$", "target_name": "Happ-android.apk" }
+      ]
+    },
+    {
+      "repo": "deltachat/deltachat-android",
+      "folder": "DeltaChat",
+      "assets": [
+        { "regex": "release.*\\.apk$", "target_name": "DeltaChat-android.apk" }
+      ]
+    },
+    {
+      "repo": "guardianproject/orbot-android",
+      "folder": "Orbot",
+      "assets": [
+        { "regex": "release.*\\.apk$", "target_name": "Orbot.apk" }
+      ]
+    },
+    {
+      "repo": "Happ-proxy/happ-desktop",
+      "folder": "Happ",
+      "assets": [
+        { "regex": "x64.*\\.exe$", "target_name": "Happ-win-x64.exe" },
+        { "regex": "arm64.*\\.exe$", "target_name": "Happ-win-arm64.exe" },
+        { "regex": "universal.*\\.dmg$", "target_name": "Happ-mac.dmg" },
+        { "regex": "x64.*\\.deb$", "target_name": "Happ-debian.deb" },
+        { "regex": "x64.*\\.rpm$", "target_name": "Happ-fedora.rpm" },
+        { "regex": "x64.*\\.zst$", "target_name": "Happ-arch.pkg.tar.zst" }
+      ]
+    }
+  ]
+}
+
+
+
+
